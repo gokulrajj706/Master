@@ -78,6 +78,7 @@ public class TestCase extends Baseclass {
 	    cart.clickTickBox();
 	    System.out.println("click tickbox successfully");
 	    cart.clickCheckout();
+	  
 	}
 	
 	@Test(priority=5)
@@ -89,6 +90,7 @@ public class TestCase extends Baseclass {
 		details.address("simakkal");
 		details.Entercode("625001");
 		details.phonenumber("2341008");
+		System.out.println("sucessfully data has entered");
 	}
 	
 }
